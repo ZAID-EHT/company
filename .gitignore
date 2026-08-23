@@ -1,0 +1,17 @@
+# Never commit captured images or vendor CLI binaries
+recovery/Images/*.ffu
+recovery/Images/*.wim
+recovery/Tools/Sanitize/*.exe
+recovery/Tools/Sanitize/*.dll
+recovery/Logs/
+
+# Runtime authorization token
+recovery/ARMED.txt
+recovery/CompanyReset/ARMED.txt
+
+# Local edits to the operator's copy of Devices.csv
+recovery/Config/Devices.local.csv
+
+# Build artifacts
+*.wim.bak
+mount/

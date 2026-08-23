@@ -1,0 +1,4 @@
+Serial,Model,Image,SanitizeProfile,Notes
+EXAMPLE-5CG123ABC,HP ProBook 650 G5,HP650G5.ffu,SamsungNVMe,Sample row - replace
+EXAMPLE-ABC456DEF,Dell Latitude 5420,Dell5420.ffu,MicronNVMe,Sample row - replace
+EXAMPLE-XYZ789GHI,Lenovo ThinkPad E14,ThinkPadE14.ffu,WDNVMe,Sample row - replace
